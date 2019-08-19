@@ -1,0 +1,3 @@
+Beechbrae Wood is a young 35 acre woodland that stretches across the north of most of Blackridge, West Lothian.  There are several very tall beech trees in a double row along the south border as well as a few circles in the middle along a ridge. The woodland is mostly gently sloping southward on a hill. Hence it’s name, Beechbrae.
+
+Beechbrae Wood is home to various elements dotted about the wood. We have an Orchard which we’re developing into a Forest Garden, Beechbrae Wild Pond and Wetland Haven, and a Community Garden with 2 polytunnels and various growing space outside.
