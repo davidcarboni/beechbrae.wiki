@@ -6,7 +6,7 @@
       * [Tom Wells](Tom-Wells)
   * [Beechbrae Wood](Woodland)
     * [Beechbrae Community Garden](Beechbrae-Garden)
-    * [Beechbrae Wild Pond & Wetland Haven](Beeckbrae-wild-pond)
+    * [Beechbrae Wild Pond & Wetland Haven](Beechbrae-wild-pond)
     * [The Orchard & Forest Garden](Orchard)
     * [The Woodland](The-Woodland)
   * [Events](Events)
