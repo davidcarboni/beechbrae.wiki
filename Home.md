@@ -1,6 +1,6 @@
 Beechbrae was born out of a dream to live more sustainably and tread lightly on the resources we have.
 
-<img src="/uploads/Beechbrae-Wild-Pond.-1024x768.jpg" width="60%" style="float:right;padding: 21px"/>
+<img src="uploads/Beechbrae-Wild-Pond.-1024x768.jpg" width="60%" style="float:right;padding: 21px"/>
 
 We are a young social enterprise and charity based in a 35 acre young woodland (Beechbrae Wood) in Blackridge, West Lothian. We are using this as a base to teach, learn & engage with our natural environment and for our local community to gain skills and knowledge in practical woodland management and sustainability.
 
