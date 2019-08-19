@@ -6,4 +6,4 @@ Even though we’re quite high up, we’ve managed to grow some cracking veg and
 
 <img src="/uploads/garden-besties.jpg" width="30%" alt="Beechbrae Polytunnels"/>
 
-<img src="/uploads/Beechbrae-Vegetables-768x721.png" width="30%" alt="Beechbrae Polytunnels"/>
+<img src="/uploads/Beechbrae-Vegetables-768x721.png" width="40%" alt="Beechbrae Polytunnels"/>
