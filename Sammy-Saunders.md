@@ -1,6 +1,6 @@
 Sammy joined the team as our Community Worker in May 2016 (funded by the Climate Challenge Fund). She had been volunteering with Beechbrae since September 2015 and has a Bachelor of Arts Degree in Community Development at the University of Glasgow.
 
-<img src="/uploads/Sammy.jpg" width="30%" alt="Sammy Saunders"/>
+<img src="uploads/Sammy.jpg" width="30%" alt="Sammy Saunders"/>
 
 Sammy has enjoyed getting to know the village of Blackridge and its residents over the past year and has been working with the local primary school with a food waste reduction project and lots of fun woodland and pond activities.
 
