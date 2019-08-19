@@ -1,6 +1,6 @@
 Ally is our Project Manager (funded by the Climate Challenge Fund) and is passionate about health and wellbeing. She loves plants, woodlands and learning about the native heritage that is around us every day.
 
-<img src="/uploads/Ally1bw.jpg" width="30%" alt="Ally Graham"/>
+<img src="uploads/Ally1bw.jpg" width="30%" alt="Ally Graham"/>
 
 Ally has undertaken significant training in woodland management and orchard care. She is a beekeeper with a Basic Beemaster distinction, a fully qualified ground based chainsaw operator (small, medium- large & windblown trees) and spent a year providing practical training and support working as a woodland manager in an employability partnership project in North Lanarkshire. She completed a B.A. and later an MSc from Edinburgh University and recently completed a MSc Gastronomy at Queen Margaret University- check out what that looks like [here](https://www.youtube.com/watch?v=0GjZNtWLt_A).
 
