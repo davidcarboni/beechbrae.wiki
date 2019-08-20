@@ -32,7 +32,7 @@ Originally from Yorkshire, Charlie has a MA(Hons) in Modern European Languages f
 
 Susi works in Education Policy with the Scottish Government and is aware of the importance of governance, good management, and has experience of coordinating strategic level meetings. She believes it is important for communities to have access to the outdoors and to have the opportunity to learn skills that can help them to widen their experiences, through facilities and activities that may not otherwise be available to them. She sees Beechbrae as an important way to do this.
 
-<img src="uploads/http://beechbrae.co.uk/wp-content/uploads/2015/07/Susi-Waugh-Photo.jpg" width="30%" alt="Susi Waugh"/>
+<img src="uploads/Susi-Waugh-Photo.jpg" width="30%" alt="Susi Waugh"/>
 
 She is a volunteer Leader with Girlguiding Scotland where she works with girls and young women helping them to learn new skills, participate in activities to challenge themselves and to have experiences to help them grow and develop. In addition she is a trainer for adult volunteers in Guiding through, including how they can provide a Safe Space for members. It is important to her to continue to offer young people this kind of experience through as wide a range of means as possible.
 
