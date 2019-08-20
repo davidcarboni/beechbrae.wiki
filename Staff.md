@@ -1,4 +1,4 @@
-We’ve got a great staff team of talented ladies working hard at Beechbrae. This year we’re focusing on community growing and helping folks reduce their food waste at home. If you’re interested in getting involved give us a shout on facebook [www.facebook.com/beechbraegarden](www.facebook.com/beechbraegarden) or pop up to say hello!
+We’ve got a great staff team of talented ladies working hard at Beechbrae. This year we’re focusing on community growing and helping folks reduce their food waste at home. If you’re interested in getting involved give us a shout on facebook [www.facebook.com/beechbraegarden](https://www.facebook.com/beechbraegarden) or pop up to say hello!
 
 ## Ally Graham
 
