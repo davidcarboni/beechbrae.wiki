@@ -153,7 +153,7 @@ def style(html):
     styled = html
 
     # Add styles
-    styled = styled.replace('<h2>', '<h2 class="entry-title">')
+    styled = styled.replace('<h2>', '<h2 style="font-family: Helvetica Neue, Arial, Helvetica, Nimbus Sans L, sans-serif;font-size:1.3em">')
 
     return styled
 
