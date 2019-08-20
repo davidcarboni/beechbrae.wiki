@@ -13,4 +13,4 @@ There are a lot of opportunities and ways that Beechbrae Wood can be used by and
 
 You can pick up additional paper surveys or drop off your completed survey in the Beechbrae envelopes at various places in Blackridge (Health Centre, Community Centre, Library, School, Shops, Pharmacy, Pubs, Church & Takeaway) from September 17 until 9 October.
 
-<img src="FLyer-PNG-sm-725x1024.png" alt="Beechbrae Blackridge Community Consultation Questionaire" width="40%"/>
+<img src="uploads/FLyer-PNG-sm-725x1024.png" alt="Beechbrae Blackridge Community Consultation Questionaire" width="40%"/>
