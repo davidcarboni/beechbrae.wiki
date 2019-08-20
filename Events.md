@@ -1,6 +1,6 @@
 **Events at Beechbrae**
 
-We have a variety of different events happening through out the year- like us on Facebook to see what we’re up to and to join in. facebook.com/beechbraegarden
+We have a variety of different events happening through out the year- like us on Facebook to see what we’re up to and to join in. [facebook.com/beechbraegarden](http://www.facebook.com/beechbraegarden)
 
 **Friday Drop in 1-3pm**
 
