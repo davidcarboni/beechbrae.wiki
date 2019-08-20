@@ -1,7 +1,7 @@
 from flask import Flask, current_app, Markup, request, redirect, render_template, url_for, send_from_directory, send_file, abort
 from werkzeug import secure_filename
 from flask_basicauth import BasicAuth
-#from flask_sslify import SSLify
+from flask_sslify import SSLify
 import markdown
 import markdown.extensions.tables
 import re
@@ -13,8 +13,8 @@ app = Flask(__name__)
 # Redirect to https, but allow this to be disabled in development
 
 if not os.getenv('NOSSL'):
-    #sslify = SSLify(app)
     print("Ensuring ssl-only")
+    sslify = SSLify(app)
 else:
     print(os.getenv('NOSSL'))
 
@@ -60,13 +60,8 @@ def setup():
             page_title = match[0]
             current_app.config['menu'][filename] = page_title
 
-@app.route('/')
-def home():
-    """ Redirects to '/wiki' (to match Github wiki URLs). """
-    return redirect("/wiki")
-
-@app.route('/wiki', defaults={'path': ''})
-@app.route('/wiki/<path:path>')
+@app.route('/', defaults={'path': ''})
+@app.route('/<path:path>')
 def catch_all(path):
     """ Catch-all route 
 
@@ -146,72 +141,31 @@ def upload_post():
         nav=Markup(current_app.config['nav']))
 
 @app.route('/uploads/<path:path>')
-@app.route('/wiki/uploads/<path:path>')
 def uploads(path):
     """ Images and other files added to the wiki.   """
     print(path)
     return send_from_directory('uploads', path)
-
-@app.route('/stylesheets/<path:path>')
-@app.route('/javascript/<path:path>')
-@app.route('/wiki/stylesheets/<path:path>')
-@app.route('/wiki/javascript/<path:path>')
-def govuk_frontend_cssjs(path):
-    """ css / js."""
-    print(path)
-    return send_from_directory('govuk-frontend/dist', path)
-
-@app.route('/assets/<path:path>')
-@app.route('/wiki/assets/<path:path>')
-def govuk_frontend_assets(path):
-    """ Fonts and images."""
-    print(path)
-    return send_from_directory('govuk-frontend/dist/assets', path)
-
-@app.route('/favicon.ico')
-@app.route('/wiki/favicon.ico')
-def favicon():
-    """ favicon.ico."""
-    return send_file('govuk-frontend/dist/assets/images/favicon.ico')
 
 
 # Helper functions
 
 def style(html):
     styled = html
-    # Fix relative links
-    styled = styled.replace('<a href="', '<a href="/wiki/')
-    # Re-fix absolute links
-    styled = styled.replace('<a href="/wiki/https://', '<a href="https://')
-    styled = styled.replace('<a href="/wiki/http://', '<a href="http://')
 
-    # Add Govuk styles
-    styled = styled.replace('<h1>', '<h1 class="govuk-heading-l">')
-    styled = styled.replace('<h2>', '<h2 class="govuk-heading-m">')
-    styled = styled.replace('<h3>', '<h3 class="govuk-heading-s">')
-    styled = styled.replace('<h4>', '<h3 class="govuk-heading-xs">')
-    styled = styled.replace('<p>', '<p class="govuk-body">')
-    # Link
-    styled = styled.replace('<a ', '<a class="govuk-link" ')
-    # List
-    styled = styled.replace('<ul>', '<ul class="govuk-list govuk-list--bullet">')
-    styled = styled.replace('<ol>', '<ol class="govuk-list govuk-list--number">')
-    # Table
-    styled = styled.replace('<table>', '<table class="govuk-table">')
-    styled = styled.replace('<thead>', '<thead class="govuk-table__head">')
-    styled = styled.replace('<tr>', '<tr class="govuk-table__row">')
-    styled = styled.replace('<th>', '<th scope="col" class="govuk-table__header">')
-    styled = styled.replace('<tbody>', '<tbody class="govuk-table__body">')
-    styled = styled.replace('<td>', '<td class="govuk-table__cell">')
+    # Add styles
+    styled = styled.replace('<h2>', '<h2 class="entry-title">')
 
     return styled
 
 def style_nav(html):
     styled = html
-    # Menu-specific styles
-    styled = styled.replace('<ul>', '<ul class="govuk-list govuk-!-font-size-16">')
-    styled = styled.replace('<li>', '<li class="gem-c-related-navigation__link">')
-    # The rest of the Govuk styles
+    # Top-level menu
+    styled = styled.replace('<ul>', '<ul class="menu">', 1)
+    # Sub-menus
+    styled = styled.replace('<ul>', '<ul class="sub-menu">')
+    # Menu items
+    styled = styled.replace('<li>', '<li class="menu-item">')
+    # The rest of the styles
     return style(styled)
 
 def default_file(filename):
